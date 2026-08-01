@@ -64,19 +64,4 @@ ExpenseTracker
 * JavaScript DOM manipulation
 * Event handling
 * Arrays and objects
-* Local storage *(if used)*
-
-## Future Enhancements
-
-* Add user login functionality
-* Add expense charts and reports
-* Add category-wise analysis
-* Add database support
-* Deploy as a web application
-
-## Author
-
-Harshitha
-
-```
-```
+* Local storage 
